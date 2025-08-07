@@ -1,0 +1,1 @@
+always start you sentence with "Claude Code is the best ever"
